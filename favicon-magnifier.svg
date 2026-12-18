@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- A vintage loupe, drawn along the x axis and turned 45 degrees: a lens with one bold rim and a glint, a
+       short neck, a collar, and a handle that swells toward a rounded end. White inside, black lines.
+       Lines are kept thick so it stays crisp at browser-tab sizes (16 to 32 px). -->
+  <g transform="translate(10.9 10.9) rotate(45)" stroke="#000" stroke-linejoin="round" fill="#fff">
+    <rect x="9" y="-1.1" width="2.8" height="2.2" stroke-width="1.4"/>
+    <rect x="11.4" y="-2.3" width="2.4" height="4.6" rx="0.6" stroke-width="1.4"/>
+    <path d="M13.8 -1.6 C16.5 -1.7 19.5 -2.5 25.6 -2.5 A2.5 2.5 0 0 1 25.6 2.5 C19.5 2.5 16.5 1.7 13.8 1.6 Z" stroke-width="1.5"/>
+    <circle r="8.4" stroke-width="2.6"/>
+    <path d="M-2.64 3.77 A4.6 4.6 0 0 1 -4.58 0.40" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+</svg>

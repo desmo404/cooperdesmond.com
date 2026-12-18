@@ -1,0 +1,85 @@
+/* Post layout, shared by every post in notes/posts/. */
+:root {
+  --font: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-size: 16px;          /* the main site's body size */
+  --text: #000;
+  --text-muted: #5E5E63;
+  --divider: #D2D2D7;
+  --surface: #FFFFFF;
+  --surface-alt: #F5F4EF;
+}
+html, body {
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: var(--font-size);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+  line-height: 1.5;
+}
+body { max-width: 900px; margin: 0 auto; padding: 36px 32px 64px 32px; }
+@media (max-width: 600px) { body { padding: 24px 18px 48px 18px; } }
+h1 { font-size: 2.1em; font-weight: 600; margin: 0 0 2px 0; line-height: 1.15; }
+.subtitle { color: var(--text-muted); font-style: italic; margin: 0 0 12px 0; }
+h2 { font-size: 1.45em; font-weight: 600; margin: 28px 0 6px 0; scroll-margin-top: 16px; }
+h3 { font-size: 1.12em; font-weight: 600; margin: 22px 0 4px 0; scroll-margin-top: 16px; }
+p { margin: 0 0 10px 0; }
+p:empty { display: none; }
+.note, .fig-note { color: var(--text-muted); font-size: 0.86em; line-height: 1.4; }
+.muted { color: var(--text-muted); font-size: 0.86em; }
+.fig-note { margin: 2px 0 0 0; }
+hr { border: 0; border-top: 1px solid var(--divider); margin: 28px 0 0 0; }
+a { color: var(--text); text-decoration: underline; }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.82em; }
+pre { background: var(--surface-alt); border: 1px solid var(--divider); border-radius: 4px;
+      padding: 10px 14px; overflow-x: auto; line-height: 1.4; }
+.prose p, .prose li { max-width: 46em; }
+.prose ol, .prose ul { padding-left: 1.3em; margin: 4px 0 10px 0; }
+.prose li { margin: 3px 0; }
+.eq { background: var(--surface-alt); border-left: 3px solid var(--divider);
+      padding: 6px 12px; margin: 6px 0 10px 0; overflow-x: auto; }
+.eq .katex-display { margin: 0.3em 0; }
+
+/* ---- Back link (top of the page) ---- */
+.back { display: inline-block; font-size: 0.9em; margin: 0 0 18px 0; }
+
+/* ---- Abstract ---- */
+.abstract p { max-width: 46em; }
+
+/* ---- Figures: a static image or a Plotly div ---- */
+.plot-wrap { margin: 4px 0 0 0; }
+.plot-wrap img, .plot-wrap svg { display: block; max-width: 100%; height: auto; }
+
+/* ---- Table of contents (filled in by post.js from the h2/h3 headings) ---- */
+.toc { background: var(--surface-alt); border: 1px solid var(--divider); border-radius: 6px;
+       padding: 12px 18px; margin: 14px 0 18px 0; font-size: 0.95em; }
+.toc:empty { display: none; }
+.toc-list, .toc-sublist { list-style: none; margin: 0; padding-left: 0; }
+.toc-list > li { margin: 4px 0; }
+.toc-sublist { margin: 2px 0 6px 14px; }
+.toc-sublist > li { margin: 1px 0; color: var(--text-muted); }
+.toc a { color: var(--text); text-decoration: none; }
+.toc-sublist a { color: var(--text-muted); }
+.toc a:hover { text-decoration: underline; }
+
+/* ---- Headline numbers ---- */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin: 8px 0 6px 0; }
+.card { border: 1px solid var(--divider); border-radius: 6px; padding: 10px 14px; }
+.card .k { color: var(--text-muted); font-size: 0.85em; line-height: 1.25; }
+.card .v { font-size: 1.55em; line-height: 1.2; margin: 2px 0; font-variant-numeric: lining-nums tabular-nums; }
+.card .s { color: var(--text-muted); font-size: 0.82em; line-height: 1.3; }
+
+/* ---- Tables ---- */
+table.data { border-collapse: collapse; width: 100%; font-size: 0.86em; margin: 6px 0 4px 0;
+             font-variant-numeric: lining-nums tabular-nums; }
+table.data th, table.data td { border-bottom: 1px solid var(--divider); padding: 4px 8px; vertical-align: top; text-align: left; }
+table.data th { background: var(--surface-alt); font-weight: 600; }
+table.data td.num, table.data th.num { text-align: right; white-space: nowrap; }
+.scroll { max-height: 520px; overflow: auto; border: 1px solid var(--divider); border-radius: 4px; }
+.scroll table.data { margin: 0; }
+details { margin: 4px 0 10px 0; }
+details > summary { cursor: pointer; font-weight: 600; padding: 3px 0; }
+
+footer { margin-top: 36px; color: var(--text-muted); font-size: 0.82em; border-top: 1px solid var(--divider); padding-top: 10px; }
+footer a { color: var(--text-muted); }
